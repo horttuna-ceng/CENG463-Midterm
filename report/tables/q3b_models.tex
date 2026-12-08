@@ -1,0 +1,11 @@
+\begin{tabular}{lrrrr}
+\toprule
+model & cv\_RMSE & val\_MAE & val\_RMSE & val\_R2 \\
+\midrule
+Dummy & 76009 & 56143 & 78765 & -0.0360 \\
+OLS & 21213 & 14369 & 21979 & 0.9193 \\
+Ridge (alpha=10) & 19497 & 13787 & 21146 & 0.9253 \\
+Lasso (alpha=0.001) & 19285 & 13403 & 20632 & 0.9289 \\
+RandomForest & 26280 & 17807 & 29714 & 0.8526 \\
+\bottomrule
+\end{tabular}

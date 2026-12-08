@@ -1,0 +1,22 @@
+\begin{tabular}{llrrrrl}
+\toprule
+feature & type & missing\_n & missing\_pct & unique & IQR\_outliers & note \\
+\midrule
+age & int64 & 0 & 0.00 & 77 & 487.00 &  \\
+balance & int64 & 0 & 0.00 & 7168 & 4729.00 & negative values (8.3\%) \\
+campaign & int64 & 0 & 0.00 & 48 & 3064.00 &  \\
+contact & str & 13020 & 28.80 & 2 & NaN &  \\
+day\_of\_week & int64 & 0 & 0.00 & 31 & 0.00 & values 1-31; looks like day of month \\
+default & str & 0 & 0.00 & 2 & NaN &  \\
+duration & int64 & 0 & 0.00 & 1573 & 3235.00 & known only after the call; excluded from main models \\
+education & str & 1857 & 4.11 & 3 & NaN &  \\
+housing & str & 0 & 0.00 & 2 & NaN &  \\
+job & str & 288 & 0.64 & 11 & NaN &  \\
+loan & str & 0 & 0.00 & 2 & NaN &  \\
+marital & str & 0 & 0.00 & 3 & NaN &  \\
+month & str & 0 & 0.00 & 12 & NaN &  \\
+pdays & int64 & 0 & 0.00 & 559 & 8257.00 & -1 = not previously contacted (special code) \\
+poutcome & str & 36959 & 81.75 & 3 & NaN & 81.8\% missing; coincides with pdays = -1 \\
+previous & int64 & 0 & 0.00 & 41 & 8257.00 &  \\
+\bottomrule
+\end{tabular}
