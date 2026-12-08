@@ -1,0 +1,5 @@
+,nokta farkı,"CI %2,5","CI %97,5",0 aralıkta mı
+RandomForest - GradBoost,0.0084,-0.0088,0.0259,True
+RandomForest - LogReg,0.0474,0.038,0.0565,False
+GradBoost - LogReg,0.039,0.0219,0.0563,False
+DecisionTree - RandomForest,0.0032,-0.0136,0.0197,True

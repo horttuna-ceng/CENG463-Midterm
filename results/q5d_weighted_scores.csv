@@ -1,0 +1,6 @@
+,0
+DecisionTree,0.7275308045637598
+LogReg,0.6525649811783925
+NB_Gaussian,0.6
+RandomForest,0.4710343621456181
+GradBoost,0.35

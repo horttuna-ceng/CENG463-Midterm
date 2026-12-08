@@ -1,0 +1,17 @@
+{
+ "Dummy": {},
+ "LogReg": {
+  "clf__C": "10",
+  "clf__class_weight": "balanced"
+ },
+ "NB_Gaussian": {
+  "clf__var_smoothing": "0.001"
+ },
+ "NB_Bernoulli": {
+  "clf__alpha": "0.01"
+ },
+ "kNN": {
+  "clf__n_neighbors": "5",
+  "clf__weights": "uniform"
+ }
+}

@@ -1,0 +1,17 @@
+,tip,eksik_n,eksik_%,benzersiz,uc_deger_IQR,not
+age,int64,0,0.0,77,487.0,
+balance,int64,0,0.0,7168,4729.0,"negatif değerler var (%8,3)"
+campaign,int64,0,0.0,48,3064.0,
+contact,str,13020,28.8,2,,
+day_of_week,int64,0,0.0,31,0.0,değerler 1-31; ayın gününe benziyor
+default,str,0,0.0,2,,
+duration,int64,0,0.0,1573,3235.0,görüşme bitince bilinir; ana modellerden çıkarıldı
+education,str,1857,4.11,3,,
+housing,str,0,0.0,2,,
+job,str,288,0.64,11,,
+loan,str,0,0.0,2,,
+marital,str,0,0.0,3,,
+month,str,0,0.0,12,,
+pdays,int64,0,0.0,559,8257.0,-1 = önceden aranmamış (özel kodlama)
+poutcome,str,36959,81.75,3,,%82 eksik; pdays=-1 ile örtüşüyor
+previous,int64,0,0.0,41,8257.0,

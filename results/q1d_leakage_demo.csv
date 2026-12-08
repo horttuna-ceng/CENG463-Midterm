@@ -1,0 +1,5 @@
+yöntem,CV ROC-AUC ort,std
+G1 geçerli (seçim fold içinde),0.6735,0.0592
+G1 INVALID (seçim tüm veride),0.7872,0.0367
+duration YOK,0.7607,0.0078
+duration VAR (sorunlu),0.9056,0.0058

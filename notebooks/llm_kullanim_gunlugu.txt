@@ -1,0 +1,3 @@
+05.12.2026 : Bilgisayarımda gerekli ortamların kurulması, ödev için gerekli veri setlerinin indirilmesi, ayrıca ödev bitimindeki raporlama kısmına hazırlık/yardım olması açısından jupyter notebook üzerinde notların temiz ve sistemli bir şekilde tutulması için organizasyon konusunda yardım aldım. 
+05.12.2026 : q1 a şıkkındaki verilerin bulunması, midterm kağıdındaki sorunun tam olarak ne istediğinin anlaşılması gibi amaçla kullanılmış olaup sorunun cevaplanması ve yorumlanması kısmında kullanılmamıştır. 
+06.12.2026 : q2 şıkkı için kodların hazırlanası, gerekli tbloların oluşturulması ve analizi. Yorumlama sonrasında yazılan metnin düzenlenmesi. 
